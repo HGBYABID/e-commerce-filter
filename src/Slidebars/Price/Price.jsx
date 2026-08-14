@@ -14,7 +14,7 @@ const Price = ({ handleChange }) => {
         <Input
           handleChange={handleChange}
           value={0}
-          title="$0 - $50"
+          title="Under $50"
           name="test2"
         />
 
@@ -35,7 +35,14 @@ const Price = ({ handleChange }) => {
         <Input
           handleChange={handleChange}
           value={150}
-          title="Over $150"
+          title="$150 - $200"
+          name="test2"
+        />
+
+        <Input
+          handleChange={handleChange}
+          value={200}
+          title="Over $200"
           name="test2"
         />
       </div>
