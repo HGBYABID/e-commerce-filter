@@ -44,6 +44,37 @@ const Colors = ({ handleChange }) => {
           color="green"
         />
 
+        <Input
+          handleChange={handleChange}
+          value="yellow"
+          title="Yellow"
+          name="test1"
+          color="yellow"
+        />
+
+        <Input
+          handleChange={handleChange}
+          value="purple"
+          title="Purple"
+          name="test1"
+          color="purple"
+        />
+
+        <Input
+          handleChange={handleChange}
+          value="orange"
+          title="Orange"
+          name="test1"
+          color="orange"
+        />
+
+        <Input
+          handleChange={handleChange}
+          value="gray"
+          title="Gray"
+          name="test1"
+          color="gray"
+        />
         <label className="sidebar-label-container">
           <input
             onChange={handleChange}

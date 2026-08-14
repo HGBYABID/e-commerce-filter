@@ -35,6 +35,12 @@ function Category({ handleChange }) {
           title="Heels"
           name="test"
         />
+        <Input
+          handleChange={handleChange}
+          value="golf shoe"
+          title="Golf Shoe"
+          name="test"
+        />
       </div>
     </div>
   );
