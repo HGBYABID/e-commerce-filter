@@ -1,21 +1,46 @@
-import Category from "../Catagory/Catagory.jsx";
-import Price from "../Price/Price.jsx";
-import Colors from "../Colors/Color.jsx";
-import "../Slidebar.css";
-
-const Sidebar = ({ handleChange }) => {
+import "./Price.css";
+import Input from "../../components/Input.jsx";
+const Price = ({ handleChange }) => {
   return (
     <>
-      <section className="sidebar">
-        <div className="logo-container">
-          <h1>🛒</h1>
-        </div>
-        <Category handleChange={handleChange} />
-        <Price handleChange={handleChange} />
-        <Colors handleChange={handleChange} />
-      </section>
+      <div>
+        <h2 className="sidebar-title">Price</h2>
+
+        <label className="sidebar-label-container">
+          <input onChange={handleChange} type="radio" value="" name="test2" />
+          <span className="checkmark"></span>All
+        </label>
+
+        <Input
+          handleChange={handleChange}
+          value={0}
+          title="$0 - $50"
+          name="test2"
+        />
+
+        <Input
+          handleChange={handleChange}
+          value={50}
+          title="$50 - $100"
+          name="test2"
+        />
+
+        <Input
+          handleChange={handleChange}
+          value={100}
+          title="$100 - $150"
+          name="test2"
+        />
+
+        <Input
+          handleChange={handleChange}
+          value={150}
+          title="Over $150"
+          name="test2"
+        />
+      </div>
     </>
   );
 };
 
-export default Sidebar;
+export default Price;
