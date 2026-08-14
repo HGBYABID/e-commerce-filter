@@ -1,0 +1,253 @@
+.main_nav {
+  height: 4.2rem;
+  width: 100%;
+  background-color: #1e293b; /* Minimalist dark slate color */
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-radius: 60px;
+  padding: 0 1.5rem;
+  gap: 1rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08); /* Very subtle shadow */
+  box-sizing: border-box;
+}
+
+/* --- LEFT: Logo Section --- */
+.container_1 {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+#logo {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+}
+
+#RMG_h1 {
+  display: flex;
+  align-items: center;
+  font-family: "Segoe UI", sans-serif;
+  font-size: 1.7rem;
+  font-weight: 700;
+  color: #ffffff;
+  letter-spacing: 0.5px;
+  margin: 0;
+}
+
+#Bazar {
+  color: #fbbf24; /* Yellow accent text */
+  margin-left: 2px;
+}
+
+/* --- MIDDLE: Search Section --- */
+.container_2 {
+  flex-grow: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  max-width: 400px;
+  height: 44px;
+  background-color: #ffffff; /* White background for search */
+  border-radius: 30px;
+  padding: 0 5px;
+  border: 1px solid #e2e8f0;
+}
+
+.search-input {
+  flex-grow: 1;
+  font-size: 1rem;
+  background: transparent;
+  border: none;
+  padding: 0 12px;
+  color: #1e293b;
+  height: 100%;
+}
+
+.search-input::placeholder {
+  color: #94a3b8;
+}
+
+.search-input:focus {
+  outline: none;
+}
+
+.search-submit {
+  background: transparent;
+  border: none;
+  padding: 0 12px 0 0;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  color: #1e293b;
+  transition: transform 0.2s ease;
+}
+
+.search-submit:hover {
+  transform: scale(1.1);
+}
+
+/* --- RIGHT: User & Cart Section --- */
+.container_3 {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+  display: flex;
+  align-items: center;
+}
+
+#btn_cart {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.2s ease;
+  height: 44px;
+  width: 44px;
+}
+
+#btn_cart:hover {
+  transform: scale(1.05);
+}
+
+#cart {
+  font-size: 28px;
+  color: #ffffff;
+}
+
+#btn_user_div {
+  border: none;
+  background: rgba(255, 255, 255, 0.1);
+  cursor: pointer;
+  padding: 0 16px 0 12px;
+  border-radius: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  transition: background 0.3s ease;
+  height: 44px;
+}
+
+#btn_user_div:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+#user_div {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+#user_name {
+  font-family: "Segoe UI", sans-serif;
+  font-weight: 600;
+  font-size: 1rem;
+  color: #ffffff;
+  white-space: nowrap;
+}
+
+#user {
+  font-size: 24px;
+  color: #ffffff;
+}
+
+/* --- RESPONSIVE DESIGN --- */
+
+@media screen and (max-width: 768px) {
+  .main_nav {
+    height: 3.8rem;
+    padding: 0 1rem;
+    border-radius: 40px;
+    gap: 0.5rem;
+  }
+
+  #RMG_h1 {
+    font-size: 1.2rem;
+  }
+  #logo {
+    width: 30px;
+    height: 30px;
+  }
+
+  #user_name {
+    display: none;
+  }
+
+  #btn_user_div {
+    padding: 0;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    justify-content: center;
+    background: transparent;
+  }
+
+  #btn_user_div:hover {
+    background: rgba(255, 255, 255, 0.1);
+  }
+
+  #user {
+    font-size: 26px;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .main_nav {
+    border-radius: 30px;
+    gap: 0.3rem;
+    padding: 0 0.8rem;
+    height: 3.5rem;
+  }
+
+  .container_2 {
+    max-width: 100%;
+    height: 38px;
+  }
+
+  .search-input {
+    font-size: 0.85rem;
+    padding: 0 8px;
+  }
+  .search-submit {
+    font-size: 1.2rem;
+    padding: 0 8px 0 0;
+  }
+
+  #RMG_h1 {
+    font-size: 0.9rem;
+  }
+  #logo {
+    width: 26px;
+    height: 26px;
+  }
+
+  #btn_cart {
+    height: 38px;
+    width: 38px;
+  }
+  #cart {
+    font-size: 22px;
+  }
+
+  #btn_user_div {
+    height: 38px;
+    width: 38px;
+  }
+  #user {
+    font-size: 22px;
+  }
+}

@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="200mm"
+   height="200mm"
+   viewBox="0 0 200 200"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
+   sodipodi:docname="Rmg_bazar_logo_without_text.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#f5ff09"
+     bordercolor="#ffffff"
+     borderopacity="1"
+     inkscape:showpageshadow="0"
+     inkscape:pageopacity="0"
+     inkscape:pagecheckerboard="false"
+     inkscape:deskcolor="#505050"
+     inkscape:document-units="mm"
+     showgrid="false"
+     inkscape:zoom="0.48"
+     inkscape:cx="632.29167"
+     inkscape:cy="437.5"
+     inkscape:window-width="1366"
+     inkscape:window-height="737"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1">
+    <inkscape:grid
+       id="grid1"
+       units="mm"
+       originx="0"
+       originy="0"
+       spacingx="0.99999999"
+       spacingy="0.99999999"
+       empcolor="#0099e5"
+       empopacity="0.30196078"
+       color="#0099e5"
+       opacity="0.14901961"
+       empspacing="5"
+       enabled="true"
+       visible="false" />
+  </sodipodi:namedview>
+  <defs
+     id="defs1">
+    <rect
+       x="290"
+       y="717.27271"
+       width="178.18182"
+       height="20"
+       id="rect3" />
+    <rect
+       x="242.72726"
+       y="718.18182"
+       width="133.63635"
+       height="60.909092"
+       id="rect1" />
+  </defs>
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <g
+       id="g8"
+       transform="translate(-200,-120)">
+      <path
+         id="rect5"
+         style="fill:#b7ff00;fill-opacity:0.996078;stroke:#040200;stroke-width:1.5;stroke-dasharray:none;stroke-opacity:1"
+         d="m 252.68028,140.11619 h 94.63943 c 18.04051,0 30.63446,14.62708 32.56409,32.56409 L 390,266.71631 c 1.92963,17.93703 -24.63978,33.1675 -42.68029,33.1675 h -94.63943 c -18.04051,0 -44.6099,-15.23048 -42.68028,-33.1675 l 10.11618,-94.03603 c 1.92962,-17.93701 14.52359,-32.56409 32.5641,-32.56409 z"
+         sodipodi:nodetypes="sssssssss" />
+      <circle
+         style="fill:#ff0000;fill-opacity:1;stroke:#ff7900;stroke-width:0;stroke-dasharray:none"
+         id="use7"
+         cx="343.50958"
+         cy="190.93227"
+         r="9.5474052" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use7"
+         id="use8"
+         transform="translate(-87.018968)" />
+      <path
+         id="path5"
+         style="display:inline;fill:#808000;fill-opacity:1;stroke:#ff7900;stroke-width:5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+         d="m 254.62253,190.93226 a 45.421574,60.813988 0 0 0 45.37748,58.13547 45.421574,60.813988 0 0 0 45.37747,-58.13547 h -3.73578 a 41.6647,55.783989 0 0 1 -41.64169,53.91919 41.6647,55.783989 0 0 1 -41.64131,-53.91919 z" />
+    </g>
+  </g>
+</svg>

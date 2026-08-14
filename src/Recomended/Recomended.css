@@ -1,0 +1,84 @@
+.Rcomended {
+  position: sticky;
+  top: 4.2rem;
+  z-index: 999;
+  width: 100%;
+  background-color: #f8f9fa;
+  padding: 10px 20px; /* Reduced padding to make it shorter */
+  border-bottom: 2px solid #e2e8f0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-sizing: border-box;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.03);
+}
+
+/* ...rest of your filter button styles stay the same... */
+
+.Rcomended h2 {
+  font-family: "Segoe UI", sans-serif;
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #1e293b;
+  margin: 0;
+  padding-right: 20px;
+}
+
+.filter-container {
+  display: flex;
+  flex-direction: row; /* Changed from column to row */
+  gap: 12px;
+  flex-wrap: wrap; /* Allows buttons to wrap on very tiny screens */
+  justify-content: flex-end;
+}
+
+.filter-btn {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 50px;
+  padding: 8px 20px; /* Smaller padding for horizontal bar */
+  font-family: "Segoe UI", sans-serif;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #475569;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  text-align: center;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.02);
+}
+
+.filter-btn:hover {
+  background: #f1f5f9;
+  border-color: #cbd5e1;
+  transform: translateY(-2px); /* Subtle pop up on hover */
+  color: #0f172a;
+}
+
+.filter-btn.active {
+  background: #1e293b;
+  border-color: #1e293b;
+  color: #ffffff;
+  box-shadow: 0 4px 8px rgba(30, 41, 59, 0.2);
+}
+
+/* Mobile adjustments */
+@media screen and (max-width: 768px) {
+  .Rcomended {
+    flex-direction: column; /* Stack title and buttons on mobile */
+    align-items: flex-start;
+    gap: 10px;
+    top: 3.8rem; /* Matches smaller mobile nav height */
+    padding: 10px 15px;
+  }
+
+  .filter-container {
+    width: 100%;
+    justify-content: flex-start;
+    gap: 8px;
+  }
+
+  .filter-btn {
+    font-size: 0.8rem;
+    padding: 6px 14px;
+  }
+}
