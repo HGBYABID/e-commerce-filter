@@ -1,93 +1,97 @@
 import "./Catagory.css";
 import Input from "../../components/Input.jsx";
 
-function Category({ handleChange }) {
+function Category({ onCategoryChange }) {
   return (
     <div>
       <h2 className="sidebar-title">Category</h2>
-
       <div>
         <label className="sidebar-label-container">
-          <input onChange={handleChange} type="radio" value="" name="test" />
+          <input
+            onChange={onCategoryChange}
+            type="radio"
+            value=""
+            name="category"
+          />
           <span className="checkmark"></span>All
         </label>
         <Input
-          handleChange={handleChange}
+          handleChange={onCategoryChange}
           value="sneakers"
           title="Sneakers"
-          name="test"
+          name="category"
         />
         <Input
-          handleChange={handleChange}
+          handleChange={onCategoryChange}
           value="flats"
           title="Flats"
-          name="test"
+          name="category"
         />
         <Input
-          handleChange={handleChange}
+          handleChange={onCategoryChange}
           value="sandals"
           title="Sandals"
-          name="test"
+          name="category"
         />
         <Input
-          handleChange={handleChange}
+          handleChange={onCategoryChange}
           value="heels"
           title="Heels"
-          name="test"
+          name="category"
         />
         <Input
-          handleChange={handleChange}
+          handleChange={onCategoryChange}
           value="golf shoe"
           title="Golf Shoe"
-          name="test"
+          name="category"
         />
         <Input
-          handleChange={handleChange}
+          handleChange={onCategoryChange}
           value="trainers"
           title="Trainers"
-          name="test"
+          name="category"
         />
         <Input
-          handleChange={handleChange}
+          handleChange={onCategoryChange}
           value="pumps"
           title="Pumps"
-          name="test"
+          name="category"
         />
         <Input
-          handleChange={handleChange}
+          handleChange={onCategoryChange}
           value="loafers"
           title="Loafers"
-          name="test"
+          name="category"
         />
         <Input
-          handleChange={handleChange}
+          handleChange={onCategoryChange}
           value="stilettos"
           title="Stilettos"
-          name="test"
+          name="category"
         />
         <Input
-          handleChange={handleChange}
+          handleChange={onCategoryChange}
           value="running shoe"
           title="Running Shoe"
-          name="test"
+          name="category"
         />
         <Input
-          handleChange={handleChange}
+          handleChange={onCategoryChange}
           value="skate"
           title="Skate"
-          name="test"
+          name="category"
         />
         <Input
-          handleChange={handleChange}
+          handleChange={onCategoryChange}
           value="court shoes"
           title="Court Shoes"
-          name="test"
+          name="category"
         />
         <Input
-          handleChange={handleChange}
+          handleChange={onCategoryChange}
           value="bridal"
           title="Bridal"
-          name="test"
+          name="category"
         />
       </div>
     </div>

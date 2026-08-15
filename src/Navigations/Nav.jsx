@@ -1,10 +1,20 @@
 import "./Nav.css";
 import logo from "../assets/Rmg_bazar_logo_without_text.svg";
 import { IoCart } from "react-icons/io5";
+import { CiSearch, CiUser } from "react-icons/ci";
+import { useState } from "react";
 
-import { CiSearch } from "react-icons/ci";
-import { CiUser } from "react-icons/ci";
-const Nav = () => {
+const Nav = ({ onSearch }) => {
+  const [searchTerm, setSearchTerm] = useState("");
+
+  const handleSearchChange = (e) => {
+    const value = e.target.value;
+    setSearchTerm(value);
+    if (onSearch) {
+      onSearch(value);
+    }
+  };
+
   return (
     <nav className="main_nav">
       <div className="container_1">
@@ -18,6 +28,8 @@ const Nav = () => {
           className="search-input"
           type="text"
           placeholder="Search items..."
+          value={searchTerm}
+          onChange={handleSearchChange}
         />
         <button className="search-submit">
           <CiSearch />

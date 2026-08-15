@@ -1,15 +1,15 @@
 import React from "react";
+import "./Slidebar.css";
 import Catagory from "./Catagory/Catagory.jsx";
 import Colors from "./Colors/Color.jsx";
 import Price from "./Price/Price.jsx";
-import "./Slidebar.css"; // Optional if you have extra styles
 
-const Slidebar = () => {
+const Slidebar = ({ onCategoryChange, onColorChange, onPriceChange }) => {
   return (
     <div className="Slidebar">
-      <Catagory />
-      <Colors />
-      <Price />
+      <Catagory onCategoryChange={onCategoryChange} />
+      <Colors onColorChange={onColorChange} />
+      <Price onPriceChange={onPriceChange} />
     </div>
   );
 };
