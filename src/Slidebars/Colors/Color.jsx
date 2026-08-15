@@ -75,19 +75,95 @@ const Colors = ({ handleChange }) => {
           name="test1"
           color="gray"
         />
-        <label className="sidebar-label-container">
-          <input
-            onChange={handleChange}
-            type="radio"
-            value="white"
-            name="test1"
-          />
-          <span
-            className="checkmark"
-            style={{ background: "white", border: "2px solid black" }}
-          ></span>
-          White
-        </label>
+
+        <Input
+          handleChange={handleChange}
+          value="white"
+          title="White"
+          name="test1"
+          color="white"
+          border="2px solid black"
+        />
+
+        <Input
+          handleChange={handleChange}
+          value="pink"
+          title="Pink"
+          name="test1"
+          color="pink"
+        />
+
+        <Input
+          handleChange={handleChange}
+          value="brown"
+          title="Brown"
+          name="test1"
+          color="brown"
+        />
+
+        <Input
+          handleChange={handleChange}
+          value="beige"
+          title="Beige"
+          name="test1"
+          color="beige"
+        />
+
+        <Input
+          handleChange={handleChange}
+          value="navy"
+          title="Navy"
+          name="test1"
+          color="navy"
+        />
+
+        <Input
+          handleChange={handleChange}
+          value="teal"
+          title="Teal"
+          name="test1"
+          color="teal"
+        />
+
+        <Input
+          handleChange={handleChange}
+          value="olive"
+          title="Olive"
+          name="test1"
+          color="olive"
+        />
+
+        <Input
+          handleChange={handleChange}
+          value="coral"
+          title="Coral"
+          name="test1"
+          color="coral"
+        />
+
+        <Input
+          handleChange={handleChange}
+          value="lavender"
+          title="Lavender"
+          name="test1"
+          color="lavender"
+        />
+
+        <Input
+          handleChange={handleChange}
+          value="gold"
+          title="Gold"
+          name="test1"
+          color="gold"
+        />
+
+        <Input
+          handleChange={handleChange}
+          value="silver"
+          title="Silver"
+          name="test1"
+          color="silver"
+        />
       </div>
     </>
   );

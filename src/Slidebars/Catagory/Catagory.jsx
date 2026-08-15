@@ -41,6 +41,54 @@ function Category({ handleChange }) {
           title="Golf Shoe"
           name="test"
         />
+        <Input
+          handleChange={handleChange}
+          value="trainers"
+          title="Trainers"
+          name="test"
+        />
+        <Input
+          handleChange={handleChange}
+          value="pumps"
+          title="Pumps"
+          name="test"
+        />
+        <Input
+          handleChange={handleChange}
+          value="loafers"
+          title="Loafers"
+          name="test"
+        />
+        <Input
+          handleChange={handleChange}
+          value="stilettos"
+          title="Stilettos"
+          name="test"
+        />
+        <Input
+          handleChange={handleChange}
+          value="running shoe"
+          title="Running Shoe"
+          name="test"
+        />
+        <Input
+          handleChange={handleChange}
+          value="skate"
+          title="Skate"
+          name="test"
+        />
+        <Input
+          handleChange={handleChange}
+          value="court shoes"
+          title="Court Shoes"
+          name="test"
+        />
+        <Input
+          handleChange={handleChange}
+          value="bridal"
+          title="Bridal"
+          name="test"
+        />
       </div>
     </div>
   );
